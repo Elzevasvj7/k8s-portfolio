@@ -1,5 +1,5 @@
 # Número de réplicas de la aplicación
-replicaCount: 5
+# replicaCount: 5
 
 # Configuración de la imagen Docker
 image:
@@ -32,4 +32,3 @@ autoscaling:
   targetCPUUtilizationPercentage: 70
 ingress:
   enabled: true
-  host: task-backend.local
